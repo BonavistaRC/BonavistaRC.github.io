@@ -48,7 +48,7 @@ blockquote {
 </html>
 
 
-# Lake Bonavista Restrictive Covenant (RC) Initiative
+<div align="center"><img style="max-width: 100%;" src="../img/LBRC-Logo-small.png "></div>
 
 ---
 

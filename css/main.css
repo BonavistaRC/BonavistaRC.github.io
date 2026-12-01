@@ -1,4 +1,23 @@
 
+:root {
+    /* Brand colours */
+    --brand-primary: #0B3764;  /* Navy */
+    --brand-secondary: #245B35; /* Dark Green */
+
+    /* Link colours */
+    --link-normal: #2369A5;   /* Blue */
+    --link-hover: #3078B5;    /* Light Blue */
+    --link-active: #36794A;   /* Light Green */
+    --link-visited: #36794A;  /* Light Green */
+
+    /* Text colours */
+    --text-primary: #000000;  /* Black */
+
+    /* Background colours */
+    --background-primary: #FFFFFF; /* White */
+    --background-secondary: #F3F6F4; /* Off White */
+}
+
 body { padding-top: 20px; padding-bottom: 40px; font-size: 16px; }
 
 h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 { font-weight: 300;}
@@ -200,7 +219,7 @@ body > .container {
 
 /* Button */
 .button {
-  background-color: #4fcdcf; /* Pastel Green */
+  background-color: var(--link-normal); 
   color: #fff;
   padding: 17px;
   text-align: center;
@@ -218,11 +237,12 @@ body > .container {
 
 /* Links */
 a {
-  color: #2a999b; /* Pastel Green */
+  color: var(--link-normal);
   text-decoration: none;
 }
 
 a:hover {
+  color: var(--link-hover);
   opacity: .8 ;
   text-decoration: none;
 }
