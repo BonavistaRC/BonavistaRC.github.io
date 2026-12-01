@@ -48,7 +48,6 @@ title: Members
 
 /* Button */
 .button {
-  background-color: #4fcdcf; /* Pastel Green */
   color: #fff;
   padding: 17px;
   text-align: center;
