@@ -83,7 +83,7 @@ title: Update Member Information
       width: 50px;
       height: 50px;
       border: 5px solid #f3f3f3;
-      border-top: 5px solid #4FCDCF;
+      border-top: 5px solid #2369A5;
       border-radius: 50%;
       animation: spin 1s linear infinite;
     }
@@ -94,7 +94,6 @@ title: Update Member Information
 
     /* Button */
     .button {
-      background-color: #4fcdcf; /* Pastel Green */
       color: #fff;
       padding: 17px;
       text-align: center;
